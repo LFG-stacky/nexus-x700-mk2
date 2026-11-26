@@ -1,0 +1,20 @@
+{
+  "project": "NEXUS-X700 Mk.II",
+  "competition": "Qoder 高校创造力大赛",
+  "category": "工业智能装备 / 3D 数字孪生",
+  "keySpecs": {
+    "ratedPayloadKg": 30,
+    "robotMassKg": 128,
+    "payloadToWeightRatio": "1:4.26",
+    "totalEnvelopeMm": 3200,
+    "repeatabilityMm": 0.012,
+    "maxTcpSpeedMs": 4.8,
+    "forceControlLatencyMs": 0.5,
+    "safetyRating": "ISO 13849 PLe / Cat.4 (<12ms fail-safe brake)",
+    "coolingSystem": "Zero-Water Sintered Copper Heat-Pipes + Forced Air Duct (<56C)",
+    "bomCommonalityPct": 84.2,
+    "massProductionTaktMin": 10
+  },
+  "entryFile": "index.html",
+  "deployment": "Static web hosting (zero build required)"
+}
