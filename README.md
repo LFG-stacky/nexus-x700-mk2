@@ -29,6 +29,7 @@
 
 ## 🌐 在线发布地址
 
-- 作品在线体验（GitHub Pages）：**https://lfg-stacky.github.io/nexus-x700-mk2/**
+- 作品在线体验（Qoder Sites）：**https://nexus-x700-mk2-scmxivlay9g.qoder.website**
+- 备用入口（GitHub Pages）：https://lfg-stacky.github.io/nexus-x700-mk2/
 - 源码仓库：https://github.com/LFG-stacky/nexus-x700-mk2
 
