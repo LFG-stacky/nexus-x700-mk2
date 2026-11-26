@@ -1,6 +1,7 @@
 # 【StudyHack】NEXUS-X700 Mk.II：下一代串并联混联变刚度工业机器人 3D 数字孪生
 
-> 天池论坛作品帖正文草稿 · 2026 Qoder 高校创造力大赛 · StudyHack 学习科研赛道
+> 已发布：https://tianchi.aliyun.com/forum/post/1110802 （2026-11-26，状态：审核中）
+> 2026 Qoder 高校创造力大赛 · StudyHack 学习科研赛道
 
 ## 自我介绍
 
