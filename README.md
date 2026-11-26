@@ -26,3 +26,8 @@
 - 入口文件：`index.html`（无本地构建依赖，无后端接口依赖，支持任意静态托管平台、GitHub Pages、Vercel、Cloudflare Pages 或大赛平台直接发布）。
 - 配套申报文本：`SUBMISSION_PITCH.md`
 - 结构化工程参数：`spec/nexus_x700_mk2_spec.json`
+## 🌐 在线发布地址
+
+- 作品在线体验（GitHub Pages）：**https://lfg-stacky.github.io/nexus-x700-mk2/**
+- 源码仓库：https://github.com/LFG-stacky/nexus-x700-mk2
+
